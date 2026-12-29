@@ -46,9 +46,9 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 
 | Day | Part 1 | Part 2 | Notes |
 | --- | :---: | :---: | --- |
-| [1](solutions/day01.py) | ⭐ | ⭐ | Count occurrences; product of the 3 most / 3 least common numbers |
-| [2](solutions/day02.py) | ⭐ | ⭐ | Forward distance around the `roygbv` wheel; part 2 reorders (r's first, then descending) to maximise it |
-| 3 | | | |
+| [1](solutions/day01.py) | ⭐ | ⭐ | Dusty Shed: Count occurrences; product of the 3 most / 3 least common numbers |
+| [2](solutions/day02.py) | ⭐ | ⭐ | Fulminating Farmland: Forward distance around the `roygbv` wheel; part 2 reorders (r's first, then descending) to maximise it |
+| [3](solutions/day03.py) | ⭐ | ⭐ | Foggy Forest: Count squares of trees; part 1 upright (diagonal corner pairs), part 2 any angle (rotate each side 90°, ÷4) |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
