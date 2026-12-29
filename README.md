@@ -1,0 +1,60 @@
+# Advent of Code 2026
+
+My solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Python (3.10+, stdlib only).
+
+## Setup
+
+```powershell
+python -m pip install -e ".[dev]"   # or just: python -m pip install pytest
+```
+
+`inputs/` is git-ignored — AoC asks that puzzle inputs aren't shared publicly.
+
+## Daily workflow
+
+```powershell
+python -m aoc new 5            # creates solutions/day05.py and an empty inputs/day05.txt
+# paste the example into EXAMPLE and its answer into EXAMPLE_PART1, write part1()
+python -m aoc run 5 -e         # run on the example (OK/WRONG vs EXAMPLE_PART1/2)
+python -m pytest solutions/day05.py
+# paste your puzzle input into inputs/day05.txt
+python -m aoc run 5 -p 1       # run on your real input, timed
+# once accepted, record it as ANSWER_PART1 in solutions/day05.py
+```
+
+Other commands:
+
+| Command | What it does |
+| --- | --- |
+| `python -m aoc run` | Run every day — after a refactor, confirms results still match `ANSWER_PART1/2` |
+| `python -m pytest` | Run all example tests and helper tests |
+| `python solutions/day05.py` | Run a single day directly (e.g. VS Code ▶ button) |
+
+## Layout
+
+```
+aoc/
+  utils.py          parsing (lines, ints, paragraphs, grid), grid helpers, bfs, dijkstra
+  runner.py         load, time and verify solutions
+  day_template.txt  template used by `python -m aoc new`
+solutions/dayXX.py  one file per day: EXAMPLE, answers, parse(), part1(), part2() and tests
+tests/              tests for the shared helpers
+inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
+```
+
+## Progress
+
+| Day | Part 1 | Part 2 | Notes |
+| --- | :---: | :---: | --- |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
+| 11 | | | |
+| 12 | | | |

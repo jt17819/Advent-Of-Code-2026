@@ -1,0 +1,52 @@
+"""Advent of Code 2026 - Day {day}: <title>
+https://adventofcode.com/2026/day/{day}
+"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # allow `python solutions/dayXX.py`
+
+from aoc import *  # noqa: E402,F401,F403  (lines, ints, grid, bfs, ...)
+
+EXAMPLE = """\
+"""
+EXAMPLE_PART1 = None  # expected example answer for part 1
+EXAMPLE_PART2 = None  # expected example answer for part 2
+
+ANSWER_PART1 = None  # your accepted answer, to catch regressions when refactoring
+ANSWER_PART2 = None
+
+
+def parse(data: str):
+    return lines(data)
+
+
+def part1(data: str):
+    parsed = parse(data)
+    return None
+
+
+def part2(data: str):
+    parsed = parse(data)
+    return None
+
+
+# `pytest` checks both parts against the example (skipped until expected values are set).
+def test_part1():
+    if EXAMPLE_PART1 is None:
+        import pytest
+        pytest.skip("no example answer yet")
+    assert part1(EXAMPLE) == EXAMPLE_PART1
+
+
+def test_part2():
+    if EXAMPLE_PART2 is None:
+        import pytest
+        pytest.skip("no example answer yet")
+    assert part2(EXAMPLE) == EXAMPLE_PART2
+
+
+if __name__ == "__main__":
+    from aoc.runner import run_day
+    run_day({day})

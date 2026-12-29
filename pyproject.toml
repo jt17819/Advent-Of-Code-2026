@@ -1,0 +1,14 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Advent of Code 2026 solutions"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["solutions", "tests"]
+python_files = ["day*.py", "test_*.py"]
+pythonpath = ["."]
