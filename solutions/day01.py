@@ -1,4 +1,4 @@
-"""Advent of Code 2026 - Day 1: <title>
+"""Advent of Code 2026 - Day 1: Dusty Shed
 https://adventofcode.com/2026/day/1
 """
 
