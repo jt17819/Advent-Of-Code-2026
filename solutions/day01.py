@@ -43,30 +43,23 @@ def parse(data: str):
     return ints(data)
 
 
-def part1(data: str):
-    k = 3
+def rank(data: str, k: int, reverse: bool = True):
     parsed = parse(data)
     count = {}
     for n in parsed:
         count[n] = count.get(n, 0) + 1
-    sorted_counts = sorted(count.items(), key=lambda x: x[1], reverse=True)
+    sorted_counts = sorted(count.items(), key=lambda x: x[1], reverse=reverse)
     ans = 1
     for i in range(k):
         ans *= sorted_counts[i][0]
     return ans
+
+def part1(data: str):
+    return rank(data, 3, reverse=True)
 
 
 def part2(data: str):
-    k = 3
-    parsed = parse(data)
-    count = {}
-    for n in parsed:
-        count[n] = count.get(n, 0) + 1
-    sorted_counts = sorted(count.items(), key=lambda x: x[1])
-    ans = 1
-    for i in range(k):
-        ans *= sorted_counts[i][0]
-    return ans
+    return rank(data, 3, reverse=False)
 
 
 # `pytest` checks both parts against the example (skipped until expected values are set).

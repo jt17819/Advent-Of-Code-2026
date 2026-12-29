@@ -46,7 +46,7 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 
 | Day | Part 1 | Part 2 | Notes |
 | --- | :---: | :---: | --- |
-| 1 | | | |
+| [1](solutions/day01.py) | ⭐ | ⭐ | Count occurrences; product of the 3 most / 3 least common numbers |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
