@@ -47,7 +47,7 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 | Day | Part 1 | Part 2 | Notes |
 | --- | :---: | :---: | --- |
 | [1](solutions/day01.py) | ⭐ | ⭐ | Count occurrences; product of the 3 most / 3 least common numbers |
-| 2 | | | |
+| [2](solutions/day02.py) | ⭐ | ⭐ | Forward distance around the `roygbv` wheel; part 2 reorders (r's first, then descending) to maximise it |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
