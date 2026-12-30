@@ -51,7 +51,7 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 | [3](solutions/day03.py) | ⭐ | ⭐ | Foggy Forest: Count squares of trees; part 1 upright (diagonal corner pairs), part 2 any angle (rotate each side 90°, ÷4) |
 | [4](solutions/day04.py) | ⭐ | ⭐ | Perilous Pier: Shortest repeating pattern with `?` wildcards; part 1 sums it per line (whole line if nothing shorter), part 2 finds it for all lines joined together |
 | [5](solutions/day05.py) | ⭐ | ⭐ | Rhythmic Factory: BFS over calculator button presses from 0, summing every distinct value; part 1 up to 3 presses, part 2 unlimited presses with values capped below 10,000 |
-| 6 | | | |
+| [6](solutions/day06.py) | ⭐ | ⭐ | Obscured Airfield: Graph is a square grid; part 1 finds the centre (smallest max BFS distance), part 2 rebuilds coordinates from two corner BFSs, then tries 8 rotations/flips + a shift to match lights 1–3 |
 | 7 | | | |
 | 8 | | | |
 | 9 | | | |
