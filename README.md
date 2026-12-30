@@ -50,7 +50,7 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 | [2](solutions/day02.py) | ⭐ | ⭐ | Fulminating Farmland: Forward distance around the `roygbv` wheel; part 2 reorders (r's first, then descending) to maximise it |
 | [3](solutions/day03.py) | ⭐ | ⭐ | Foggy Forest: Count squares of trees; part 1 upright (diagonal corner pairs), part 2 any angle (rotate each side 90°, ÷4) |
 | [4](solutions/day04.py) | ⭐ | ⭐ | Perilous Pier: Shortest repeating pattern with `?` wildcards; part 1 sums it per line (whole line if nothing shorter), part 2 finds it for all lines joined together |
-| 5 | | | |
+| [5](solutions/day05.py) | ⭐ | ⭐ | Rhythmic Factory: BFS over calculator button presses from 0, summing every distinct value; part 1 up to 3 presses, part 2 unlimited presses with values capped below 10,000 |
 | 6 | | | |
 | 7 | | | |
 | 8 | | | |
