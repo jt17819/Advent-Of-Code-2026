@@ -52,7 +52,7 @@ inputs/dayXX.txt    your pasted puzzle inputs (git-ignored)
 | [4](solutions/day04.py) | ⭐ | ⭐ | Perilous Pier: Shortest repeating pattern with `?` wildcards; part 1 sums it per line (whole line if nothing shorter), part 2 finds it for all lines joined together |
 | [5](solutions/day05.py) | ⭐ | ⭐ | Rhythmic Factory: BFS over calculator button presses from 0, summing every distinct value; part 1 up to 3 presses, part 2 unlimited presses with values capped below 10,000 |
 | [6](solutions/day06.py) | ⭐ | ⭐ | Obscured Airfield: Graph is a square grid; part 1 finds the centre (smallest max BFS distance), part 2 rebuilds coordinates from two corner BFSs, then tries 8 rotations/flips + a shift to match lights 1–3 |
-| 7 | | | |
+| [7](solutions/day07.py) | ⭐ | ⭐ | Lava Flows: Part 1 follows location rules recursively to find `SHOVEL`; part 2 keeps repeated rules and cancels unknowns with Gaussian elimination to find `X` |
 | 8 | | | |
 | 9 | | | |
 | 10 | | | |
